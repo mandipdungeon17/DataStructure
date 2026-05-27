@@ -1,0 +1,961 @@
+ENGINE-16004 Exception while closing command context: ENGINE-03083 Exception while executing Batch Database Operations with message '
+### Error flushing statements.  Cause: org.apache.ibatis.executor.BatchExecutorException: org.camunda.bpm.engine.impl.persistence.entity.ExecutionEntity.insertExecution (batch index #1) failed. Cause: java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+### Cause: org.apache.ibatis.executor.BatchExecutorException: org.camunda.bpm.engine.impl.persistence.entity.ExecutionEntity.insertExecution (batch index #1) failed. Cause: java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+org.postgresql.util.PSQLException: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".
+org.postgresql.util.PSQLException: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".
+'. Flush summary: 
+ [
+  INSERT ExecutionEntity[2a9f5a76-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2a9f5a77-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2a9f5a78-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2b46bdae-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2b47a810-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2b4f70b6-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2a84a681-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b46968e-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469690-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469691-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469692-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469693-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469695-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469699-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b46969b-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a815-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a819-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a820-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a822-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a828-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a82b-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a837-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a83d-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2a84a67e-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2a84a67f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2a84a680-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2a84a682-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b46968d-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b46968f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b469694-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b469696-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b469697-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b469698-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b46969a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b46969c-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a811-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a812-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a813-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a814-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a816-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a817-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a818-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81b-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81c-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81d-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81e-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a821-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a823-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a824-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a825-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a826-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a827-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a829-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82c-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82d-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82e-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a830-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a831-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a832-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a833-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a834-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a835-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a836-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a838-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a839-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83b-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83c-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83e-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a840-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a841-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47cf54-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b481d78-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b481d79-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b481d7a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b481d7b-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b4f70b3-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b4f70b4-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a79-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7a-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7b-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7c-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7d-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7e-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7f-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a80-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70b7-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70b8-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70b9-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70ba-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70bb-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70bc-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70bd-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70be-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[27946418-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[27946419-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641a-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641b-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641c-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641d-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641e-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641f-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ecf-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed0-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed1-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed2-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed3-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed4-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed5-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed6-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e3-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e4-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e5-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e6-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e7-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e8-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e9-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050ea-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2741b080-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[276c4338-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[276c433b-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[276c433c-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[276c433e-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640a-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640b-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640c-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640d-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640e-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640f-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946410-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946411-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946412-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946413-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946414-56cf-11ef-8be1-22f9065cce99]
+  DELETE ByteArrayEntity[276c4337-56cf-11ef-8be1-22f9065cce99]
+  DELETE ByteArrayEntity[276c4339-56cf-11ef-8be1-22f9065cce99]
+  DELETE ByteArrayEntity[276c433d-56cf-11ef-8be1-22f9065cce99]
+  DELETE ByteArrayEntity[27a04b07-56cf-11ef-8be1-22f9065cce99]
+  UPDATE ExecutionEntity[27719972-56cf-11ef-8be1-22f9065cce99]
+  UPDATE ExecutionEntity[276da1d0-56cf-11ef-8be1-22f9065cce99]
+  UPDATE ExecutionEntity[253e3ece-56cf-11ef-8be1-22f9065cce99]
+  DELETE ExecutionEntity[27946417-56cf-11ef-8be1-22f9065cce99]
+]
+org.camunda.bpm.engine.ProcessEngineException: ENGINE-03083 Exception while executing Batch Database Operations with message '
+### Error flushing statements.  Cause: org.apache.ibatis.executor.BatchExecutorException: org.camunda.bpm.engine.impl.persistence.entity.ExecutionEntity.insertExecution (batch index #1) failed. Cause: java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+### Cause: org.apache.ibatis.executor.BatchExecutorException: org.camunda.bpm.engine.impl.persistence.entity.ExecutionEntity.insertExecution (batch index #1) failed. Cause: java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+org.postgresql.util.PSQLException: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".
+org.postgresql.util.PSQLException: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".
+'. Flush summary: 
+ [
+  INSERT ExecutionEntity[2a9f5a76-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2a9f5a77-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2a9f5a78-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2b46bdae-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2b47a810-56cf-11ef-8be1-22f9065cce99]
+  INSERT ExecutionEntity[2b4f70b6-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2a84a681-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b46968e-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469690-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469691-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469692-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469693-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469695-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b469699-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b46969b-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a815-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a819-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a820-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a822-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a828-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a82b-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a837-56cf-11ef-8be1-22f9065cce99]
+  INSERT ByteArrayEntity[2b47a83d-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2a84a67e-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2a84a67f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2a84a680-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2a84a682-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b46968d-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b46968f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b469694-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b469696-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b469697-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b469698-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b46969a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b46969c-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a811-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a812-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a813-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a814-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a816-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a817-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a818-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81b-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81c-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81d-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81e-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a81f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a821-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a823-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a824-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a825-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a826-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a827-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a829-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82c-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82d-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82e-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a82f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a830-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a831-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a832-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a833-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a834-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a835-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a836-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a838-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a839-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83b-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83c-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83e-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a83f-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a840-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47a841-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b47cf54-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b481d78-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b481d79-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b481d7a-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b481d7b-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b4f70b3-56cf-11ef-8be1-22f9065cce99]
+  INSERT VariableInstanceEntity[2b4f70b4-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a79-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7a-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7b-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7c-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7d-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7e-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a7f-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2a9f5a80-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70b7-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70b8-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70b9-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70ba-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70bb-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70bc-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70bd-56cf-11ef-8be1-22f9065cce99]
+  INSERT EventSubscriptionEntity[2b4f70be-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[27946418-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[27946419-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641a-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641b-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641c-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641d-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641e-56cf-11ef-8be1-22f9065cce99]
+  DELETE EventSubscriptionEntity[2794641f-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ecf-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed0-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed1-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed2-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed3-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed4-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed5-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[253e3ed6-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e3-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e4-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e5-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e6-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e7-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e8-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050e9-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[274050ea-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2741b080-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[276c4338-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[276c433b-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[276c433c-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[276c433e-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640a-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640b-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640c-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640d-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640e-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[2794640f-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946410-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946411-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946412-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946413-56cf-11ef-8be1-22f9065cce99]
+  UPDATE VariableInstanceEntity[27946414-56cf-11ef-8be1-22f9065cce99]
+  DELETE ByteArrayEntity[276c4337-56cf-11ef-8be1-22f9065cce99]
+  DELETE ByteArrayEntity[276c4339-56cf-11ef-8be1-22f9065cce99]
+  DELETE ByteArrayEntity[276c433d-56cf-11ef-8be1-22f9065cce99]
+  DELETE ByteArrayEntity[27a04b07-56cf-11ef-8be1-22f9065cce99]
+  UPDATE ExecutionEntity[27719972-56cf-11ef-8be1-22f9065cce99]
+  UPDATE ExecutionEntity[276da1d0-56cf-11ef-8be1-22f9065cce99]
+  UPDATE ExecutionEntity[253e3ece-56cf-11ef-8be1-22f9065cce99]
+  DELETE ExecutionEntity[27946417-56cf-11ef-8be1-22f9065cce99]
+]
+	at org.camunda.bpm.engine.impl.db.EnginePersistenceLogger.flushDbOperationsException(EnginePersistenceLogger.java:693) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.db.entitymanager.DbEntityManager.flushDbOperations(DbEntityManager.java:362) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.db.entitymanager.DbEntityManager.flushDbOperationManager(DbEntityManager.java:325) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.db.entitymanager.DbEntityManager.flush(DbEntityManager.java:297) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.interceptor.CommandContext.flushSessions(CommandContext.java:208) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.interceptor.CommandContext.close(CommandContext.java:137) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.interceptor.CommandContextInterceptor.execute(CommandContextInterceptor.java:116) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.spring.SpringTransactionInterceptor$1.doInTransaction(SpringTransactionInterceptor.java:46) ~[camunda-engine-spring-7.11.0.jar!/:7.11.0]
+	at org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:140) ~[spring-tx-5.3.15.jar!/:5.3.15]
+	at org.camunda.bpm.engine.spring.SpringTransactionInterceptor.execute(SpringTransactionInterceptor.java:44) ~[camunda-engine-spring-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.interceptor.ProcessApplicationContextInterceptor.execute(ProcessApplicationContextInterceptor.java:70) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.interceptor.LogInterceptor.execute(LogInterceptor.java:33) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.MessageCorrelationBuilderImpl.execute(MessageCorrelationBuilderImpl.java:313) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.MessageCorrelationBuilderImpl.correlateWithResult(MessageCorrelationBuilderImpl.java:224) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at com.honeywell.intelligrated.wes.asrsmanager.camunda.process.ProcessUtils.sendMessageWithVariables(ProcessUtils.java:418) ~[classes!/:?]
+	at com.honeywell.intelligrated.wes.asrsmanager.camunda.process.ProcessUtils$$FastClassBySpringCGLIB$$35093f57.invoke(<generated>) ~[classes!/:?]
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218) ~[spring-core-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:783) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:175) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:175) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:698) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at com.honeywell.intelligrated.wes.asrsmanager.camunda.process.ProcessUtils$$EnhancerBySpringCGLIB$$9b0d2a34.sendMessageWithVariables(<generated>) ~[classes!/:?]
+	at com.honeywell.intelligrated.wes.asrsmanager.camunda.process.ProcessManager.processPickMoveReceivedInSameSlotOfActiveStoreMove(ProcessManager.java:1518) ~[classes!/:?]
+	at com.honeywell.intelligrated.wes.asrsmanager.camunda.process.ProcessManager$$FastClassBySpringCGLIB$$505a2cd3.invoke(<generated>) ~[classes!/:?]
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218) ~[spring-core-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:783) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:175) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:175) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:698) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at com.honeywell.intelligrated.wes.asrsmanager.camunda.process.ProcessManager$$EnhancerBySpringCGLIB$$fbd24028.processPickMoveReceivedInSameSlotOfActiveStoreMove(<generated>) ~[classes!/:?]
+	at com.honeywell.intelligrated.wes.asrsmanager.messaging.inbound.TaskManagerEventListener.consumeRetrievalTaskReleasedEvent(TaskManagerEventListener.java:100) ~[classes!/:?]
+	at com.honeywell.intelligrated.wes.asrsmanager.messaging.inbound.TaskManagerEventListener$$FastClassBySpringCGLIB$$4987c532.invoke(<generated>) ~[classes!/:?]
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218) ~[spring-core-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:783) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.adapter.AfterReturningAdviceInterceptor.invoke(AfterReturningAdviceInterceptor.java:57) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:175) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:175) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:698) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at com.honeywell.intelligrated.wes.asrsmanager.messaging.inbound.TaskManagerEventListener$$EnhancerBySpringCGLIB$$2b51bca5.consumeRetrievalTaskReleasedEvent(<generated>) ~[classes!/:?]
+	at jdk.internal.reflect.GeneratedMethodAccessor1147.invoke(Unknown Source) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[?:?]
+	at java.lang.reflect.Method.invoke(Unknown Source) ~[?:?]
+	at com.hon.reds.async.service.ListenerServiceInvoker.invokeService(ListenerServiceInvoker.java:77) ~[reds-async-4.1.18.jar!/:?]
+	at com.hon.reds.async.service.ListenerServiceInvoker$$FastClassBySpringCGLIB$$19e2b5c.invoke(<generated>) ~[reds-async-4.1.18.jar!/:?]
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218) ~[spring-core-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:783) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-5.3.15.jar!/:5.3.15]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:388) ~[spring-tx-5.3.15.jar!/:5.3.15]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:753) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:698) ~[spring-aop-5.3.15.jar!/:5.3.15]
+	at com.hon.reds.async.service.ListenerServiceInvoker$$EnhancerBySpringCGLIB$$fa907e0d.invokeService(<generated>) ~[reds-async-4.1.18.jar!/:?]
+	at com.hon.reds.async.inbound.processors.InboundMessageProcessor.process(InboundMessageProcessor.java:35) ~[reds-async-4.1.18.jar!/:?]
+	at org.apache.camel.support.processor.DelegateSyncProcessor.process(DelegateSyncProcessor.java:64) ~[camel-support-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.support.processor.DelegateAsyncProcessor.process(DelegateAsyncProcessor.java:93) ~[camel-support-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.reifier.errorhandler.NoErrorHandlerReifier$1.process(NoErrorHandlerReifier.java:39) ~[camel-core-engine-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultAsyncProcessorAwaitManager.process(DefaultAsyncProcessorAwaitManager.java:83) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.support.AsyncProcessorSupport.process(AsyncProcessorSupport.java:40) ~[camel-support-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.CamelInternalProcessor.process(CamelInternalProcessor.java:260) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.Pipeline$PipelineTask.run(Pipeline.java:90) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor$Worker.schedule(DefaultReactiveExecutor.java:148) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor.scheduleSync(DefaultReactiveExecutor.java:65) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.Pipeline.process(Pipeline.java:145) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.errorhandler.RedeliveryErrorHandler$RedeliveryTask.doRun(RedeliveryErrorHandler.java:702) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.errorhandler.RedeliveryErrorHandler$RedeliveryTask.run(RedeliveryErrorHandler.java:616) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor$Worker.schedule(DefaultReactiveExecutor.java:148) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor.scheduleSync(DefaultReactiveExecutor.java:65) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.errorhandler.RedeliveryErrorHandler.process(RedeliveryErrorHandler.java:175) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.access$201(TransactionErrorHandler.java:46) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler$2.process(TransactionErrorHandler.java:232) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultAsyncProcessorAwaitManager.process(DefaultAsyncProcessorAwaitManager.java:83) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.processByErrorHandler(TransactionErrorHandler.java:229) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.process(TransactionErrorHandler.java:107) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.process(TransactionErrorHandler.java:120) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.errorhandler.RedeliveryErrorHandler$RedeliveryTask.doRun(RedeliveryErrorHandler.java:702) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.errorhandler.RedeliveryErrorHandler$RedeliveryTask.run(RedeliveryErrorHandler.java:616) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor$Worker.schedule(DefaultReactiveExecutor.java:148) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor.scheduleSync(DefaultReactiveExecutor.java:65) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.errorhandler.RedeliveryErrorHandler.process(RedeliveryErrorHandler.java:175) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.access$201(TransactionErrorHandler.java:46) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler$2.process(TransactionErrorHandler.java:232) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultAsyncProcessorAwaitManager.process(DefaultAsyncProcessorAwaitManager.java:83) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.processByErrorHandler(TransactionErrorHandler.java:229) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler$1.doInTransactionWithoutResult(TransactionErrorHandler.java:193) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.springframework.transaction.support.TransactionCallbackWithoutResult.doInTransaction(TransactionCallbackWithoutResult.java:36) ~[spring-tx-5.3.15.jar!/:5.3.15]
+	at org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:140) ~[spring-tx-5.3.15.jar!/:5.3.15]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.doInTransactionTemplate(TransactionErrorHandler.java:186) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.processInTransaction(TransactionErrorHandler.java:143) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.process(TransactionErrorHandler.java:111) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.spring.spi.TransactionErrorHandler.process(TransactionErrorHandler.java:120) ~[camel-spring-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.CamelInternalProcessor.process(CamelInternalProcessor.java:286) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.Pipeline$PipelineTask.run(Pipeline.java:90) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor$Worker.schedule(DefaultReactiveExecutor.java:148) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultReactiveExecutor.scheduleMain(DefaultReactiveExecutor.java:60) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.Pipeline.process(Pipeline.java:147) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.processor.CamelInternalProcessor.process(CamelInternalProcessor.java:286) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.impl.engine.DefaultAsyncProcessorAwaitManager.process(DefaultAsyncProcessorAwaitManager.java:83) ~[camel-base-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.support.AsyncProcessorSupport.process(AsyncProcessorSupport.java:40) ~[camel-support-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.component.rabbitmq.RabbitConsumer.doHandleDelivery(RabbitConsumer.java:107) ~[camel-rabbitmq-3.4.0.jar!/:3.4.0]
+	at org.apache.camel.component.rabbitmq.RabbitConsumer.handleDelivery(RabbitConsumer.java:82) ~[camel-rabbitmq-3.4.0.jar!/:3.4.0]
+	at com.rabbitmq.client.impl.ConsumerDispatcher$5.run(ConsumerDispatcher.java:149) ~[amqp-client-5.12.0.jar!/:5.12.0]
+	at com.rabbitmq.client.impl.ConsumerWorkService$WorkPoolRunnable.run(ConsumerWorkService.java:104) ~[amqp-client-5.12.0.jar!/:5.12.0]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source) ~[?:?]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source) ~[?:?]
+	at java.lang.Thread.run(Unknown Source) [?:?]
+Caused by: org.apache.ibatis.exceptions.PersistenceException: 
+### Error flushing statements.  Cause: org.apache.ibatis.executor.BatchExecutorException: org.camunda.bpm.engine.impl.persistence.entity.ExecutionEntity.insertExecution (batch index #1) failed. Cause: java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+### Cause: org.apache.ibatis.executor.BatchExecutorException: org.camunda.bpm.engine.impl.persistence.entity.ExecutionEntity.insertExecution (batch index #1) failed. Cause: java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+	at org.apache.ibatis.exceptions.ExceptionFactory.wrapException(ExceptionFactory.java:30) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.flushStatements(DefaultSqlSession.java:255) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.camunda.bpm.engine.impl.db.sql.DbSqlSession.flushOperations(DbSqlSession.java:90) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.db.entitymanager.DbEntityManager.flushDbOperations(DbEntityManager.java:357) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	... 132 more
+Caused by: org.apache.ibatis.executor.BatchExecutorException: org.camunda.bpm.engine.impl.persistence.entity.ExecutionEntity.insertExecution (batch index #1) failed. Cause: java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+	at org.apache.ibatis.executor.BatchExecutor.doFlushStatements(BatchExecutor.java:146) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.BaseExecutor.flushStatements(BaseExecutor.java:129) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.BaseExecutor.flushStatements(BaseExecutor.java:122) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.CachingExecutor.flushStatements(CachingExecutor.java:114) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.flushStatements(DefaultSqlSession.java:253) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.camunda.bpm.engine.impl.db.sql.DbSqlSession.flushOperations(DbSqlSession.java:90) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.db.entitymanager.DbEntityManager.flushDbOperations(DbEntityManager.java:357) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	... 132 more
+Caused by: java.sql.BatchUpdateException: Batch entry 0 insert into ACT_RU_EXECUTION
+    (
+      ID_,
+      ROOT_PROC_INST_ID_,
+      PROC_INST_ID_,
+      BUSINESS_KEY_,
+      PROC_DEF_ID_,
+      ACT_ID_,
+      ACT_INST_ID_,
+      IS_ACTIVE_,
+      IS_CONCURRENT_,
+      IS_SCOPE_,
+      IS_EVENT_SCOPE_,
+      PARENT_ID_,
+      SUPER_EXEC_,
+      SUPER_CASE_EXEC_,
+      CASE_INST_ID_,
+      SUSPENSION_STATE_,
+      CACHED_ENT_STATE_,
+      SEQUENCE_COUNTER_,
+      TENANT_ID_,
+      REV_
+    )
+    values
+    (
+      '2a9f5a76-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      '36b292c4-5597-11ef-939c-26df971ab460',
+      NULL,
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      'FALSE',
+      'TRUE',
+      'FALSE',
+      'FALSE',
+      '253e3ece-56cf-11ef-8be1-22f9065cce99',
+      NULL,
+      NULL,
+      NULL,
+      1,
+      0,
+      18,
+      NULL,
+      1
+    ) was aborted: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleCompletion(BatchResultHandler.java:201) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:531) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127) ~[HikariCP-4.0.3.jar!/:?]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java) ~[HikariCP-4.0.3.jar!/:?]
+	at org.apache.ibatis.executor.BatchExecutor.doFlushStatements(BatchExecutor.java:122) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.BaseExecutor.flushStatements(BaseExecutor.java:129) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.BaseExecutor.flushStatements(BaseExecutor.java:122) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.CachingExecutor.flushStatements(CachingExecutor.java:114) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.flushStatements(DefaultSqlSession.java:253) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.camunda.bpm.engine.impl.db.sql.DbSqlSession.flushOperations(DbSqlSession.java:90) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.db.entitymanager.DbEntityManager.flushDbOperations(DbEntityManager.java:357) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	... 132 more
+Caused by: org.postgresql.util.PSQLException: ERROR: insert or update on table "act_ru_execution" violates foreign key constraint "act_fk_exe_procinst"
+  Detail: Key (proc_inst_id_)=(253e3ece-56cf-11ef-8be1-22f9065cce99) is not present in table "act_ru_execution".
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2565) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2297) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:520) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644) ~[postgresql-42.2.24.jar!/:42.2.24]
+	at com.zaxxer.hikari.pool.ProxyStatement.executeBatch(ProxyStatement.java:127) ~[HikariCP-4.0.3.jar!/:?]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeBatch(HikariProxyPreparedStatement.java) ~[HikariCP-4.0.3.jar!/:?]
+	at org.apache.ibatis.executor.BatchExecutor.doFlushStatements(BatchExecutor.java:122) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.BaseExecutor.flushStatements(BaseExecutor.java:129) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.BaseExecutor.flushStatements(BaseExecutor.java:122) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.executor.CachingExecutor.flushStatements(CachingExecutor.java:114) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.flushStatements(DefaultSqlSession.java:253) ~[mybatis-3.4.4.jar!/:3.4.4]
+	at org.camunda.bpm.engine.impl.db.sql.DbSqlSession.flushOperations(DbSqlSession.java:90) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	at org.camunda.bpm.engine.impl.db.entitymanager.DbEntityManager.flushDbOperations(DbEntityManager.java:357) ~[camunda-engine-7.11.0.jar!/:7.11.0]
+	... 132 more
